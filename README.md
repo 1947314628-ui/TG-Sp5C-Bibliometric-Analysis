@@ -5,10 +5,10 @@ Dual-database (WoSCC + PubMed) bibliometric analysis of acupuncture research on 
 
 ## Key Results
 - Co-citation network: Q=0.50 (Leiden), S=0.25, 113 nodes
-- MK trend: tau=0.634, p<10e-5
+- MK trend: tau=0.655, p<10e-5 (descriptive N=238)
 - Structural gap: propriospinal=0, rubrospinal=0 (true zero in full-text)
 - Top country: China 155, USA 20, South Korea 17
-- Top author: Ding Y (12), Yang EJ (8), Zeng YS (8)
+- Top author: Ding Y (12), Zeng YS (8), Yang EJ (8)
 
 ## Repository Structure
 ```
